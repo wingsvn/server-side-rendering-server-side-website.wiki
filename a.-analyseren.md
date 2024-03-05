@@ -68,3 +68,14 @@ Na de briefing met Roy en Jaap van TuMi Mundo heb ik met mijn team een debriefin
 > HvA Frontend Design and Development
 ***
 
+## feedback debriefing
+
+> Hoi Anne en het hele HvA TuMi Mundo team,
+>  
+> Ten eerste leuk om jullie ontmoet te hebben en te zien dat jullie interesse hebben in ons mooie project!. De debriefing ziet er goed uit en omvat alle zaken zoals besproken.
+> We kijken uit naar 14 Maart!!
+>  
+> Groet,
+>  
+> Roy en Jaap
+
