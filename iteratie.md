@@ -8,6 +8,7 @@
 
 06 maart 
 * custom properties
+* sitemap schetsen
 * coderen
 
 07 maart
