@@ -1,1 +1,10 @@
-hufwoe
+# 05.03.2024
+
+Van TuMi Mundo hebben we in Figma al een design gekregen. Tijdens deze sprint zal ik mij richten op de stories van het design. Hiervan heb ik ook een wireframe en breakdownschets gemaakt.
+
+<img width="692" alt="image" src="https://github.com/wingsvn/server-side-rendering-server-side-website/assets/144009709/7af33b59-8486-47dc-bf3b-fabc01c0d737">
+
+<img width="692" alt="image" src="https://github.com/wingsvn/server-side-rendering-server-side-website/assets/144009709/94f7d48a-29bb-495d-8a5d-4ca6258a21c6">
+
+<img width="692" alt="image" src="https://github.com/wingsvn/server-side-rendering-server-side-website/assets/144009709/8253813b-e011-403a-9622-8263d8b97e68">
+
