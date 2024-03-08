@@ -10,7 +10,7 @@ Van TuMi Mundo hebben we in Figma al een design gekregen. Tijdens deze sprint za
 
 # 06.03.2023 sitemap / UML diagram
 
-Ik heb een sitemap en UML diagram geschetst om inzicht te krijgen in de node routes.
+Ik heb een sitemap en UML diagram geschetst om inzicht te krijgen in de node routes. Hierin kun je de pagina's, de url en de routes terugzien.
 
 ![image0](https://github.com/wingsvn/server-side-rendering-server-side-website/assets/144009709/2c35a6aa-35ad-47d6-a962-d89ea882cf95)
 
