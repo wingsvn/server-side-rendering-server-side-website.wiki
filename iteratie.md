@@ -14,5 +14,8 @@
 07 maart
 * coderen
 
+08 maart
+* code/design review
+
 
 
