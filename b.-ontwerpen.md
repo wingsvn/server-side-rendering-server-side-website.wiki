@@ -8,7 +8,7 @@ Van TuMi Mundo hebben we in Figma al een design gekregen. Tijdens deze sprint za
 
 <img width="692" alt="image" src="https://github.com/wingsvn/server-side-rendering-server-side-website/assets/144009709/8253813b-e011-403a-9622-8263d8b97e68">
 
-#06.03.2023 sitemap / UML diagram
+# 06.03.2023 sitemap / UML diagram
 
 Ik heb een sitemap en UML diagram geschetst om inzicht te krijgen in de node routes.
 
