@@ -30,6 +30,8 @@ Vervolgens ben ik begonnen met de homepage, ik heb een opzet gemaakt met EJS van
 Ik heb de rest van de routes aangemaakt voor het fetchen van data vanuit verschillende endpoints.
 Hierna heb ik nog een deel in opgezet in EJS, data loopen en verder gestyled met css (deel 3).
 
+# 11.03.2024 verder coderen (html + styling: flex)
+
 
 
 
