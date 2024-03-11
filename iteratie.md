@@ -17,5 +17,8 @@
 08 maart
 * code/design review
 
+11 maart
+* coderen: flex
+
 
 
