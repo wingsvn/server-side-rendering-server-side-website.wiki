@@ -18,7 +18,11 @@
 * code/design review
 
 11 maart
-* coderen: flex
+* coderen: homepage met flex
+
+12 maart 
+* coderen: navigatie met grid
+* coderen: navigatie animatie met javascript
 
 
 
