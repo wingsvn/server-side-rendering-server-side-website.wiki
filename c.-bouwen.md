@@ -127,6 +127,23 @@ hamburger.addEventListener("click", function() {
 }) 
 ```
 
+# 13.03.2024 background + navigatie
+
+Ik had een background die zich meerder keren herhaalde op de achtergrond. Dit heb ik opgelost met ```background-repeat: no-repeat``` en ```background-size: 100%```.
+
+```
+body {
+    width: 100%;
+    height: 100vh;
+    box-sizing: border-box;
+    padding: 0.5rem;
+    background: linear-gradient(var(--screen-color-method), var(--screen-color-method-dark));
+    background-repeat: no-repeat; 
+    background-size: 100%;
+}
+```
+
+
 
 
 
