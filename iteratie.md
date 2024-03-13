@@ -24,5 +24,10 @@
 * coderen: navigatie met grid
 * coderen: navigatie animatie met javascript
 
+13 maart 
+* coderen: navigatie animatie net css only
+* documenteren
+
+
 
 
