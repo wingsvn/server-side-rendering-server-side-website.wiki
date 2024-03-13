@@ -5,4 +5,7 @@ Met het team van TuMi Mundo hebben wij een code/design review gekregen van Suus.
 feedback van Suus:
 * compacter maken van code in de server.js
 * fallback op images toevoegen
-* 
+
+
+# 14.03.2024 sprint review
+
