@@ -23,15 +23,109 @@ Om te controleren of alles ook werkt, heb ik een loop geschreven om gegevens uit
 # 06.03.2024 custom properties + a start in EJS
 Van TuMi mundo hebben we een styleguide meegekregen met de fonts en kleuren die zij gebruiken. Ik heb eerst al deze kleuren in de ```:root``` neergezet en de fonts gedownload uit Google fonts.
 
-Vervolgens ben ik begonnen met de homepage, ik heb een opzet gemaakt met EJS van deel 1. Daarna ben ik dit gaan stylen in CSS.
+Vervolgens ben ik begonnen met de homepage, ik heb een opzet gemaakt met EJS. Daarna ben ik dit gaan stylen in CSS.
 
+Om de nummering toe te voegen aan de <ol> heb ik ```list-counter``` toegevoegd.
+
+```
+ol {
+    display: flex; 
+    justify-content: center;
+    flex-direction: row;
+    width: 100%;
+    margin-top: 1rem;
+    overflow: hidden;
+    counter-reset: list-counter;
+    color: var(--text-color-white);
+}
+```
+
+```
+ol li::before {
+    content: counter(list-counter) "."; /* insert the counter value as content  + add "." after the number */
+    counter-increment: list-counter; /* increment the counter value */
+}
+```
 
 # 07.03.2024 data loopen + verder coderen
 Ik heb de rest van de routes aangemaakt voor het fetchen van data vanuit verschillende endpoints.
-Hierna heb ik nog een deel in opgezet in EJS, data loopen en verder gestyled met css (deel 3).
+Hierna ben ik verder gaan coderen in EJS, data loopen en verder gestyled met css (deel 3). Ik heb voor de sectie 'all stories' EJS geschreven en de bijbehorende data geloopt. Vervolgens heb ik dit gestyled.
+
+Om alleen de eerste 2 talen uit het endpoint voor talen op te halen, heb ik ```slice``` gebruikt.
+
+```
+<!--hier mee selecteer ik alleen de eerste 2 languages uit de directus API-->
+<% languages.slice(0, 2).forEach(language => { %>
+        <button class="languages">
+            <img src="https://fdnd-agency.directus.app/assets/<%= language.flag %>">
+            <h3> <%= language.language %> </h3>
+        </button>
+```
+
+Om een van de buttons een andere kleur te geven dan de rest heb ik ```:first-child``` gebruikt.
+
+```
+button.languages:first-child {
+    background-color: #998DB2;
+}
+```
+
+Ik heb de layout van de stories gebouwd met css flex, om verschillende elementen naast elkaar te kunnen zetten, heb ik bepaalde elementen weer samen in een ```<div>``` geplaatst.
+
 
 # 11.03.2024 verder coderen (html + styling: flex)
 
+Vandaag ben ik verder gegaan met de playlisten die je op de website kunt vinden. Hier heb ik weer EJS voor geschreven en daarna gestyled met flex.
+
+Om de laatste regel binnen de playlist overal op gelijke hoogte te krijgen heb ik ```margin-top: auto``` gebruikt.
+
+```
+ul li .playlist-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto; /* hiermee zorg ik ervoor dat de laatste regel onderaan wordt gepositioneerd */
+}
+```
+
+# 12.03.2024 navigatie
+
+Vandaag heb ik me bezig  gehouden met de navigatie/menu. Dit heb ik gecodeerd met css grid. Ik heb de grid-template-columns een waarde auto auto gegeven, de breedte wordt hierdoor aangepast op basis van de content/items.
+
+```
+nav ul {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 2.5rem;
+}
+```
+
+Om de lijst in het midden te krijgen heb ik weer flex gebruikt.
+
+```
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--menu-background);
+    width: 100%;
+    height: 100vh;
+    z-index: 100;
+    margin-top: -42rem; /* nav uit beeld */
+}
+```
+
+Met javascript 3 stappenplan heb ik gezorgd voor de interactie van het menu.
+
+```
+const hamburger = document.querySelector(".hamburger")
+
+const nav = document.querySelector('nav')
+
+hamburger.addEventListener("click", function() {
+    nav.classList.toggle('active')
+}) 
+```
 
 
 
