@@ -26,7 +26,10 @@
 
 13 maart 
 * coderen: navigatie animatie net css only
+* fine tunen: links + data koppelen
 * documenteren
+* testen
+
 
 
 
