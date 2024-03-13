@@ -139,6 +139,7 @@ body {
     padding: 0.5rem;
     background: linear-gradient(var(--screen-color-method), var(--screen-color-method-dark));
 }
+```
 
 Ik wilde nog graag de navigatie fixen, dus heb ik bij Joost om hulp gevraagd. Met een voorbeeld code van Krijn heb ik een in- en uitklapbare menu kunnen bouwen. Met de ```:target``` selector heb ik de nav geselecteerd en hiermee een verschuiving toegevoegd.
 
@@ -162,6 +163,7 @@ nav {
 nav:target {
     transform: translateY(0);
 }
+
 ```
 
 
