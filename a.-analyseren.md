@@ -4,8 +4,14 @@ Ik heb de leertaak doorgelezen en geforkt. Deze sprint werken we weer met nieuwe
 
 <img width="876" alt="image" src="https://github.com/wingsvn/server-side-rendering-server-side-website/assets/144009709/2a1eb7c2-abdd-41f3-9339-56dea59e5b15">
 
+Wij hebben ons ook gezamenlijk voorbereid op de briefing met de opdrachtgevers door vooraf zoveel mogelijk gegevens te verzamelen over TuMi Mundo en de opdracht. We hebben van informatie dat we nog misten een vragenlijst opgezet.
 
-Wij hebben ons ook gezamenlijk voorbereid op de briefing met de opdrachtgevers door vooraf zoveel mogelijk gegevens te verzamelen over TuMi Mundo en de opdracht. Vervolgens hebben wij een briefing gehad van Roy en Jaap van TuMi Mundo. We hebben tijdens deze briefing data verzameld voor een content model voor de website die wij gaan bouwen.
+> Wat voor website moet het worden?
+> Moet er data aangepast kunnen worden? Zo ja, wat voor data?
+> Zijn er componenten die we moeten gebruiken/hergebruiken die niet aangepast hoeven te worden (bijv. footers of navigatie)?
+> Wat is de belangrijkste data die moet worden weergeven/ aangepast? 
+
+Vervolgens hebben wij een briefing gehad van Roy en Jaap van TuMi Mundo. We hebben tijdens deze briefing vragen gesteld en data verzameld voor een content model voor de website die wij gaan bouwen.
 
 ![image](https://github.com/wingsvn/server-side-rendering-server-side-website/assets/144009709/3b9d2950-65d1-47e4-81e7-fabb293da819)
 
