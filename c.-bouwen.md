@@ -115,7 +115,7 @@ nav {
 }
 ```
 
-Met javascript 3 stappenplan heb ik gezorgd voor de interactie van het menu.
+Met javascript 3 stappenplan heb ik gezorgd voor de interactie van het menu. Ik heb nu een menu die tevoorschijn komt als er op het hamburger icon wordt geklikt. Ik kan nog wel scrollen naar de rest van de pagina als ik het menu open heb staan. Ook moet ik nog zorgen voor een sluit icon.
 
 ```
 const hamburger = document.querySelector(".hamburger")
@@ -129,21 +129,39 @@ hamburger.addEventListener("click", function() {
 
 # 13.03.2024 background + navigatie
 
-Ik had een background die zich meerder keren herhaalde op de achtergrond. Dit heb ik opgelost met ```background-repeat: no-repeat``` en ```background-size: 100%```.
+Ik had een background die zich meerder keren herhaalde op de achtergrond. Dit heb ik opgelost door ```height: 100vh``` weg te halen.
 
 ```
 body {
     width: 100%;
-    height: 100vh;
+    /* height: 100vh; */
     box-sizing: border-box;
     padding: 0.5rem;
     background: linear-gradient(var(--screen-color-method), var(--screen-color-method-dark));
-    background-repeat: no-repeat; 
-    background-size: 100%;
 }
+
+Ik wilde nog graag de navigatie fixen, dus heb ik bij Joost om hulp gevraagd. Met een voorbeeld code van Krijn heb ik een in- en uitklapbare menu kunnen bouwen. Met de ```:target``` selector heb ik de nav geselecteerd en hiermee een verschuiving toegevoegd.
+
 ```
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--menu-background);
+    width: 100%;
+    height: 100vh;
+    z-index: 100;
+    margin-top: 0rem; /* nav uit beeld */
+    position: fixed;
+    inset: 0;
+    right: 100%;
+    transition: 0.5s ease-out;
+    transform: translateY(-100%);
+}
 
-
+nav:target {
+    transform: translateY(0);
+}
 
 
 
