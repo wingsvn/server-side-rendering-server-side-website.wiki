@@ -22,8 +22,9 @@ Ik heb mijn werk gepresenteerd door te vertellen wat ik heb gemaakt en hoever ik
 Ik heb zelf een aantal vragen gesteld voor meer duidelijkheid over de content. 
 * Waar staat de groene knop precies voor?
   > dit staat voor verschillende fases van het leerproces, dit is gebaseerd op de leeftijd. dus bijv leeftijd: 0-1 jaar: luisteren, 1-2 jaar: de eerste woordjes, etc..
+  > elke fase heeft een andere focus, dus afhankelijk van wat je wilt leren kun je terug naar de verschillende fases.
 
-* Is elke verhaal in 2 talen te beluisteren, als in, is er van elk verhaal een directe vertaling of heeft elke taal andere soorten verhalen?
+* Is elke verhaal in 2 talen te beluisteren of heeft elke taal andere soorten verhalen?
  > voor elk verhaal is er een directe vertaling naar een andere taal, maar er zijn ook verhalen die alleen in een specifieke taal te beluisteren zijn.
 
 Ook heb ik feedback verzameld, directe/individuele feedback, maar ook algemene feedback.
