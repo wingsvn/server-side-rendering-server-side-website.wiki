@@ -14,6 +14,7 @@ Ik was bij een aantal links en foto's vergeten een beschrijving toe toevoegen. D
 
 <img width="456" alt="image" src="https://github.com/wingsvn/server-side-rendering-server-side-website/assets/144009709/795464c6-567b-4cf0-aa69-1c747cfee50b">
 
+Bespreken met de opdrachtgever.
 
 # 14.03.2024 sprint review
 
