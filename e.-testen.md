@@ -22,15 +22,17 @@ Ik heb mijn werk gepresenteerd door te vertellen wat ik heb gemaakt, een website
 Ik heb zelf een aantal vragen gesteld voor meer duidelijkheid over de content. 
 * Waar staat de groene knop precies voor?
   > dit staat voor verschillende fases van het leerproces, dit is gebaseerd op de leeftijd. dus bijv leeftijd: 0-1 jaar: luisteren, 1-2 jaar: de eerste woordjes, etc..
-  > elke fase heeft een andere focus, dus afhankelijk van wat je wilt leren kun je terug naar de verschillende fases.
+  > elke fase heeft een andere focus, dus afhankelijk van wat je wilt leren kun je wisselen naar de verschillende fases.
 
 * Is elke verhaal in 2 talen te beluisteren of heeft elke taal andere soorten verhalen?
   > voor elk verhaal is er een directe vertaling naar een andere taal, maar er zijn ook verhalen die alleen in een specifieke taal te beluisteren zijn.
+  > In de story zelf, kun je als ouder de tekst van de story wisselen naar de moedertaal.
 
 Ook heb ik feedback verzameld, directe/individuele feedback, maar ook algemene feedback.
 
 * in de suggested playlist toevoegen waarom dit wordt geadviseerd, eg. vanwege onvoldoende beheersing van bepaalde klanken.
 * shuffle en sleepmode toevoegen aan de playlist pagina.
+* de story settings komen alleen te voorschijn na de 1e keer luisteren van een story, daarna kun je story settings wijzigen via de profile page.
 * op de playlist van de lessons pagina aangeven welke talen er zich in de playlist bevinden.
 * de let's do it button op de homepage leidt naar de lessons pagina.
 * WCAG toegankelijkheid: nog eens kijken naar het contrast van de knoppen van de fases en de icoontjes.
@@ -43,4 +45,4 @@ Ook heb ik feedback verzameld, directe/individuele feedback, maar ook algemene f
 * lessons pagina: een selectie van verhalen ipv allemaal inladen
 * wat gebeurt er als je op add story klikt? make a playlist pagina of pop-up?
 
-Dit neem ik mee naar de volgende sprint.
+Dit neem ik mee naar de volgende sprint en voor de volgende sprint review op 4 april.
