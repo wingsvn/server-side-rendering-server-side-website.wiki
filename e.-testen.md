@@ -25,7 +25,7 @@ Ik heb zelf een aantal vragen gesteld voor meer duidelijkheid over de content.
   > elke fase heeft een andere focus, dus afhankelijk van wat je wilt leren kun je terug naar de verschillende fases.
 
 * Is elke verhaal in 2 talen te beluisteren of heeft elke taal andere soorten verhalen?
- > voor elk verhaal is er een directe vertaling naar een andere taal, maar er zijn ook verhalen die alleen in een specifieke taal te beluisteren zijn.
+  > voor elk verhaal is er een directe vertaling naar een andere taal, maar er zijn ook verhalen die alleen in een specifieke taal te beluisteren zijn.
 
 Ook heb ik feedback verzameld, directe/individuele feedback, maar ook algemene feedback.
 
