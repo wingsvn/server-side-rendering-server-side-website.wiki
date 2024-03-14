@@ -17,3 +17,29 @@ Ik was bij een aantal links en foto's vergeten een beschrijving toe toevoegen. D
 
 # 14.03.2024 sprint review
 
+Vandaag ben ik met mijn team samen gekomen en hebben we met de opdrachtgevers Jaap en Roy een sprint review gehouden.
+Ik heb mijn werk gepresenteerd door te vertellen wat ik heb gemaakt en hoever ik ben gekomen. 
+Ik heb zelf een aantal vragen gesteld voor meer duidelijkheid over de content. 
+* Waar staat de groene knop precies voor?
+  > dit staat voor verschillende fases van het leerproces, dit is gebaseerd op de leeftijd. dus bijv leeftijd: 0-1 jaar: luisteren, 1-2 jaar: de eerste woordjes, etc..
+
+* Is elke verhaal in 2 talen te beluisteren, als in, is er van elk verhaal een directe vertaling of heeft elke taal andere soorten verhalen?
+ > voor elk verhaal is er een directe vertaling naar een andere taal, maar er zijn ook verhalen die alleen in een specifieke taal te beluisteren zijn.
+
+Ook heb ik feedback verzameld, directe/individuele feedback, maar ook algemene feedback.
+
+* in de suggested playlist toevoegen waarom dit wordt geadviseerd, eg. vanwege onvoldoende beheersing van bepaalde klanken.
+* shuffle en sleepmode toevoegen aan de playlist pagina.
+* op de playlist van de lessons pagina aangeven welke talen er zich in de playlist bevinden.
+* de let's do it button op de homepage leidt naar de lessons pagina.
+* WCAG toegankelijkheid: nog eens kijken naar het contrast van de knoppen van de fases en de icoontjes.
+* homepage animeren?
+* smart searchbar voor de stories pagina.
+* sorteer filter op de stories pagina: klanken, lengte van de verhalen (eg short stories), gender, downloaded playlist.
+* de verhalen op de lessons pagina naast elkaar bij desktop versie.
+* own playlist: add playlist vooraan, vervolgens de afspeellijsten?
+* zichtbaar menu voor desktop versie, hamburger menu voor mobiel
+* lessons pagina: een selectie van verhalen ipv allemaal inladen
+* wat gebeurt er als je op add story klikt? make a playlist pagina of pop-up?
+
+Dit neem ik mee naar de volgende sprint.
