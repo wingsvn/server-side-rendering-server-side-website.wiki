@@ -10,15 +10,15 @@ feedback van Suus:
 
 <img width="461" alt="image" src="https://github.com/wingsvn/server-side-rendering-server-side-website/assets/144009709/0b9e3f21-b56a-4848-821c-06e20134b0f5">
 
-Ik was bij een aantal links en foto's vergeten een beschrijving toe toevoegen. Dit heb ik gefixeerd door aria-labels en alternative text toe te voegen.
+Ik was bij een aantal links en foto's vergeten een beschrijving toe toevoegen. Dit heb ik verbeterd door aria-labels en alternative text toe te voegen.
 
 <img width="456" alt="image" src="https://github.com/wingsvn/server-side-rendering-server-side-website/assets/144009709/795464c6-567b-4cf0-aa69-1c747cfee50b">
 
 
 # 14.03.2024 sprint review
 
-Vandaag ben ik met mijn team samen gekomen en hebben we met de opdrachtgevers Jaap en Roy een sprint review gehouden.
-Ik heb mijn werk gepresenteerd door te vertellen wat ik heb gemaakt en hoever ik ben gekomen. 
+Vandaag ben ik met het TuMi Mundo team samen gekomen en hebben we met de opdrachtgevers Jaap en Roy een sprint review gehouden.
+Ik heb mijn werk gepresenteerd door te vertellen wat ik heb gemaakt, een website volgens het ontwerp dat we hebben gekregen, en hoever ik ben gekomen. 
 Ik heb zelf een aantal vragen gesteld voor meer duidelijkheid over de content. 
 * Waar staat de groene knop precies voor?
   > dit staat voor verschillende fases van het leerproces, dit is gebaseerd op de leeftijd. dus bijv leeftijd: 0-1 jaar: luisteren, 1-2 jaar: de eerste woordjes, etc..
