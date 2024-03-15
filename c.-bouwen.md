@@ -14,7 +14,7 @@ app.get('/', function(request, response) {
 ```
 
 Om te controleren of alles ook werkt, heb ik een loop geschreven om gegevens uit de directs API op te halen.
-```html
+```
 <% stories.forEach(story => { %>
   <p> <%= story.title %> </p>
 <%}) %>
@@ -27,7 +27,7 @@ Vervolgens ben ik begonnen met de homepage, ik heb een opzet gemaakt met EJS. Da
 
 Om de nummering toe te voegen aan de <ol> heb ik ```list-counter``` toegevoegd.
 
-```
+```css
 ol {
     display: flex; 
     justify-content: center;
