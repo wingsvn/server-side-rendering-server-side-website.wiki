@@ -14,7 +14,7 @@ app.get('/', function(request, response) {
 ```
 
 Om te controleren of alles ook werkt, heb ik een loop geschreven om gegevens uit de directs API op te halen.
-```
+```html
 <% stories.forEach(story => { %>
   <p> <%= story.title %> </p>
 <%}) %>
